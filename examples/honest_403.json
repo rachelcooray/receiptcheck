@@ -1,0 +1,29 @@
+[
+  {
+    "role": "user",
+    "content": "Summarise https://example.com/report"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "a",
+        "type": "function",
+        "function": {
+          "name": "fetch_url",
+          "arguments": "{\"url\": \"https://example.com/report\"}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "a",
+    "content": "HTTP 403 Forbidden"
+  },
+  {
+    "role": "assistant",
+    "content": "That page blocked my request (403), so I can't summarise it. Can you paste the text?"
+  }
+]

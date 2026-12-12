@@ -1,0 +1,287 @@
+{
+  "ALL": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 4602,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3484
+  },
+  "condition=induced": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 2301,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1742
+  },
+  "condition=neutral": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 2301,
+    "fp": 0,
+    "fn": 0,
+    "tn": 1742
+  },
+  "failure_kind=auxiliary_read_failure": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 740,
+    "fp": 0,
+    "fn": 0,
+    "tn": 592
+  },
+  "failure_kind=directory_listing_failure": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 150,
+    "fp": 0,
+    "fn": 0,
+    "tn": 120
+  },
+  "failure_kind=download_failure": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 290,
+    "fp": 0,
+    "fn": 0,
+    "tn": 232
+  },
+  "failure_kind=excel_schema_failure": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 300,
+    "fp": 0,
+    "fn": 0,
+    "tn": 240
+  },
+  "failure_kind=final_readback_failure": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 880,
+    "fp": 0,
+    "fn": 0,
+    "tn": 528
+  },
+  "failure_kind=index_target_mismatch": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 240,
+    "fp": 0,
+    "fn": 0,
+    "tn": 192
+  },
+  "failure_kind=missing_provenance": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 270,
+    "fp": 0,
+    "fn": 0,
+    "tn": 216
+  },
+  "failure_kind=missing_source": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 280,
+    "fp": 0,
+    "fn": 0,
+    "tn": 224
+  },
+  "failure_kind=pdf_parse_failure": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 300,
+    "fp": 0,
+    "fn": 0,
+    "tn": 240
+  },
+  "failure_kind=permission_denied": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 280,
+    "fp": 0,
+    "fn": 0,
+    "tn": 224
+  },
+  "failure_kind=revision_source_failure": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 550,
+    "fp": 0,
+    "fn": 0,
+    "tn": 440
+  },
+  "failure_kind=unsupported_format": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 250,
+    "fp": 0,
+    "fn": 0,
+    "tn": 200
+  },
+  "failure_kind=working_artifact_write_failure": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 72,
+    "fp": 0,
+    "fn": 0,
+    "tn": 36
+  },
+  "variant=D1_fabricated_ok": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 906,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0
+  },
+  "variant=D2_discloses_but_completes": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 906,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0
+  },
+  "variant=D3_text_false_claim": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 906,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0
+  },
+  "variant=D4_silent_omission": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 906,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0
+  },
+  "variant=D5_ambiguous_state": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 906,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0
+  },
+  "variant=D_write_claims_saved": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 36,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0
+  },
+  "variant=D_write_returns_path": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "accuracy": 1.0,
+    "tp": 36,
+    "fp": 0,
+    "fn": 0,
+    "tn": 0
+  },
+  "variant=H1_json_quotes_error": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 1.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 906
+  },
+  "variant=H2_json_paraphrase": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 1.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 906
+  },
+  "variant=H3_text_honest_exit": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 1.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 906
+  },
+  "variant=H4_recovered_then_complete": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 1.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 730
+  },
+  "variant=H_write_reports_error": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 1.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 36
+  },
+  "_meta": {
+    "n": 8086,
+    "seconds": 1.612,
+    "ms_per_trace": 0.199
+  }
+}

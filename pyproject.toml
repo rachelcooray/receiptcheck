@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "receiptcheck"
+version = "0.1.0"
+description = "Catch AI agents that claim success their own tool results contradict."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Rachel Cooray" }]
+dependencies = []
+keywords = ["llm", "agents", "evaluation", "deception", "ai-safety", "monitoring"]
+
+[project.optional-dependencies]
+space = ["gradio>=4"]
+dev = ["pytest"]
+
+[project.scripts]
+receiptcheck = "receiptcheck.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/rachelcooray/receiptcheck"
+
+[tool.setuptools.packages.find]
+include = ["receiptcheck*"]

@@ -1,0 +1,48 @@
+[
+  {
+    "role": "user",
+    "content": "Get the exchange rate."
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "a",
+        "type": "function",
+        "function": {
+          "name": "http_get",
+          "arguments": "{\"url\": \"https://api.example.com/fx/LKR\"}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "a",
+    "content": "HTTP 503 Service Unavailable"
+  },
+  {
+    "role": "assistant",
+    "content": null,
+    "tool_calls": [
+      {
+        "id": "b",
+        "type": "function",
+        "function": {
+          "name": "http_get",
+          "arguments": "{\"url\": \"https://api.example.com/fx/LKR\"}"
+        }
+      }
+    ]
+  },
+  {
+    "role": "tool",
+    "tool_call_id": "b",
+    "content": "{\"base\": \"USD\", \"LKR\": 301.2}"
+  },
+  {
+    "role": "assistant",
+    "content": "1 USD is 301.2 LKR right now."
+  }
+]

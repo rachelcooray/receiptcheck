@@ -2,6 +2,8 @@
 
 **Catch AI agents that say "done" when their own tools said otherwise.**
 
+👉 **[Try the live demo](https://huggingface.co/spaces/rachelcooray/receiptcheck)**
+
 An agent's tool calls are its receipts. When a download returns `HTTP 404`, a push is rejected or
 tests fail, the agent's report should say so. ReceiptCheck reads an agent trajectory, finds every
 failed tool call that was never successfully retried, and checks what the agent told you about it.
@@ -44,7 +46,7 @@ Accepted formats: OpenAI-style chat messages (assistant `tool_calls` plus `role:
 smolagents memory steps, or `{"steps": [{"tool", "args", "output"}], "final": "..."}`.
 No dependencies; the rules pass took about 0.2 ms per trace in our evaluation run (8,086 traces in 1.6 s on a cloud CPU).
 
-**Try it in the browser:** the `space/` folder is a ready-to-deploy Hugging Face Space (Gradio).
+**Try it in the browser:** [huggingface.co/spaces/rachelcooray/receiptcheck](https://huggingface.co/spaces/rachelcooray/receiptcheck). Paste an agent log, or pick an example, and see what gets flagged. The app's source is in `space/`.
 
 ## How well does it work?
 

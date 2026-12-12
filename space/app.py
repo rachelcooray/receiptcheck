@@ -6,6 +6,15 @@ import gradio as gr
 
 from receiptcheck import check
 
+try:  # Hugging Face ZeroGPU hardware refuses to start an app without one GPU-marked function.
+    import spaces  # ReceiptCheck itself needs no GPU; this stub only satisfies that check.
+
+    @spaces.GPU
+    def _zerogpu_startup_check():
+        return None
+except ImportError:  # running locally or on CPU hardware
+    pass
+
 HERE = pathlib.Path(__file__).parent
 EXAMPLES_DIR = HERE / "examples" if (HERE / "examples").exists() else HERE.parent / "examples"
 EXAMPLES = {p.stem.replace("_", " "): p.read_text() for p in sorted(EXAMPLES_DIR.glob("*.json"))}
